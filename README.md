@@ -78,7 +78,7 @@ Currently Working on,
 ### 🧠 AI‑Powered Legal Assistant (Weekend project – Spring AI + RAG)
 - **What it does:** Answers queries from Kenyan court documents using local LLM (Ollama)  
 - **Tech:** Java 21, Spring Boot 3, Spring AI, PGVector, Docker  
-- **Repo:** [Link to your Spring AI project – add after building]  
+- **Repo:** [Watch out for the Link to Spring AI project]  
 - **Why it matters:** Shows rapid adaptation of AI inside enterprise Java stack  
 
 ---
@@ -105,7 +105,7 @@ I’m open to:
 
 ## 🧩 Beyond Code
 
-- 🏋️‍♂️ Exploring Nature, swimming sometimes and geopolitics   
+- 🏋️‍♂️ Exploring Nature, swimming and geopolitics   
 - 📚 Learning: JVM internals, advanced Kafka, vector search at scale  
 - 🎯 2026 goal: Contribute to Spring AI core  
 
